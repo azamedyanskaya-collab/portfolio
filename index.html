@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Замедянська Альона — motion designer</title>
-<meta name="description" content="Портфоліо моушн-дизайнерки та відеомейкерки: трейлери, тизери та реклама для відеоігор.">
+<meta name="description" content="Замедянська Альона — моушн-дизайнерка та відеомейкерка. Портфоліо: анімація, відео, монтаж. / Alona Zamedianska — motion designer &amp; videomaker portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;800&family=Onest:wght@400;500;600;800&family=Playfair+Display:ital,wght@1,900&family=Bebas+Neue&family=Caveat:wght@700&family=Space+Mono:wght@700&family=Anton&display=swap&subset=cyrillic" rel="stylesheet">
 <style>
@@ -245,6 +245,24 @@ section,header{padding-inline:max(clamp(16px,4vw,48px),calc((100% - 1400px)/2))}
 .art{height:clamp(220px,36vh,360px)}
 .wrap .art{height:clamp(280px,46vh,460px)}
 }
+
+/* desktop: email fix + Animation|Videomaker side by side, Editing centered */
+@media(min-width:621px){
+.contact .cn{max-width:900px}
+.contact .cn{grid-template-columns:minmax(0,1fr) auto}
+.contact h2.ct{font-size:clamp(2.4rem,5.4vw,4rem);white-space:nowrap}
+.contact .rc{min-width:0}
+.contact .rc .mail{font-size:clamp(.85rem,1.4vw,1.05rem)}
+.contact .cph{left:max(10px,calc(50% - 500px))}
+}
+@media(min-width:1000px){
+.duo{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,80px);padding-inline:max(clamp(16px,4vw,48px),calc((100% - 1400px)/2))}
+.duo section{padding-inline:0}
+.duo .tiles{grid-template-columns:repeat(2,minmax(0,340px))}
+.mont{padding-top:0}
+.mont .head{justify-items:center;text-align:center}
+.mont .row{justify-content:center}
+}
 @media(max-width:620px){
 .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tile h3{font-size:.85rem;margin-top:12px}.tile p{font-size:.82rem}
@@ -288,7 +306,7 @@ dd{font-size:.95rem}
     <div class="note">
       <div class="bar"><span>‹ Notes</span><span><i>···</i>Done</span></div>
       <h1 data-t="h1"></h1>
-      <div class="meta"><span data-t="sub"></span><b>2026</b></div>
+      <div class="meta"><span data-t="sub"></span></div>
     </div>
     <div class="ring"><img src="assets/alyona.jpg" alt="Alona Zamedianska"></div>
     <a class="lab" href="#works" data-t="swipe"></a>
@@ -317,6 +335,7 @@ dd{font-size:.95rem}
   <button class="frame" id="play"><b></b><span>0:45</span></button>
 </section>
 
+<div class="duo">
 <section id="works">
   <div class="head"><h2 data-t="hA"></h2></div>
   <div class="tiles">
@@ -360,7 +379,8 @@ dd{font-size:.95rem}
     </a>
   </div>
 </section>
-<section>
+</div>
+<section class="mont">
   <div class="head"><h2 data-t="hE"></h2></div>
   <div class="row edit" id="edit"></div>
 </section>
